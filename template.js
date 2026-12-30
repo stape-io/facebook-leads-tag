@@ -13,7 +13,7 @@ const sendHttpRequest = require('sendHttpRequest');
 ==============================================================================*/
 
 const eventData = getAllEventData();
-const API_VERSION = '26.0';
+const API_VERSION = '27.0';
 
 if (shouldExitEarly(data, eventData)) {
   return data.gtmOnSuccess();
